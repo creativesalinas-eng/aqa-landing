@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aQa a domicilio | Agua de manantial directa a tu puerta</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; color: #0f172a; }
+  </style>
+
+  <!-- Meta Pixel Code (Samanta Salinas - ID: 1015424812458256) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1015424812458256');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1015424812458256&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body class="bg-white antialiased">
+
+  <!-- PEGA AQUÍ LA URL QUE TE DIO GOOGLE APPS SCRIPT -->
+  <script>
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwWPuccp8Tug8ooZPupZTTgTJ7wf0pbZw1ykiuUnGsKWCvzbGIIHVLOShDkIQFgjVf6/exec";
+  </script>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100">
+    <div class="max-w-3xl mx-auto px-5 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-full bg-[#0099d6] flex items-center justify-center text-white font-extrabold text-sm tracking-tight">
+          aQa
+        </div>
+        <span class="font-semibold text-slate-700 text-sm">aQa México</span>
+      </div>
+      <a href="#revisar-zona" class="bg-[#0077a8] hover:bg-[#00628b] text-white text-xs font-semibold px-4 py-2.5 rounded-full transition">
+        Revisar cobertura
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-2xl mx-auto px-5 pt-10 pb-12 text-center">
+    <div class="inline-block bg-sky-50 text-[#0077a8] text-xs font-semibold px-3.5 py-1.5 rounded-full mb-5">
+      Agua de manantial purificada · CDMX y Área Metropolitana
+    </div>
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.12] mb-5">
+      Garrafones de agua de manantial, directo a tu puerta.
+    </h1>
+    <p class="text-slate-600 text-base leading-relaxed mb-7 max-w-xl mx-auto">
+      La mayor parte del agua embotellada que tomas viene de pozos profundos o red municipal. La nuestra nace en el manantial San Bartolo y llega a tu puerta con análisis de laboratorio en cada lote y certificación Kosher. Sin salir de casa. Sin cargar garrafones.
+    </p>
+    <a href="#revisar-zona" class="inline-flex items-center justify-center gap-2 bg-[#0077a8] hover:bg-[#00628b] text-white font-bold text-sm px-7 py-4 rounded-xl shadow-sm transition w-full sm:w-auto">
+      Solicitar servicio a domicilio
+    </a>
+    <p class="text-[11px] text-slate-400 mt-3">
+      Respuesta en minutos · Sin contratos ni pedidos forzosos · Entrega programada
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-4 text-xs text-slate-600 font-medium mt-6">
+      <span class="flex items-center gap-1.5"><span class="text-[#0099d6]">✓</span> 100% de manantial</span>
+      <span class="flex items-center gap-1.5"><span class="text-[#0099d6]">✓</span> Certificación Kosher</span>
+      <span class="flex items-center gap-1.5"><span class="text-[#0099d6]">✓</span> A domicilio en CDMX</span>
+    </div>
+
+    <!-- FOTO HERO -->
+    <div class="mt-9 rounded-3xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3] max-w-md mx-auto">
+      <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=80" alt="Entrega de garrafón aQa a domicilio" class="w-full h-full object-cover" />
+    </div>
+  </section>
+
+  <!-- COBERTURA + FORMULARIO DE 3 CUADROS (GUARDA EN EXCEL / GOOGLE SHEETS) -->
+  <section id="revisar-zona" class="bg-[#edf7fa] py-14 px-5">
+    <div class="max-w-xl mx-auto">
+      <p class="text-[11px] font-bold tracking-widest uppercase text-[#0077a8] mb-2">COBERTURA</p>
+      <h2 class="text-3xl font-extrabold text-slate-900 mb-3">¿Llegamos a tu colonia?</h2>
+      <p class="text-sm text-slate-600 leading-relaxed mb-6">
+        Atendemos colonias seleccionadas de la Ciudad de México y el Área Metropolitana. Déjanos tus datos y un asesor te confirmará tu cobertura y horario de ruta.
+      </p>
+
+      <!-- Etiquetas de colonias -->
+      <div class="flex flex-wrap gap-2 mb-8">
+        <span class="bg-white text-slate-700 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-xs border border-slate-100">Polanco y Lomas</span>
+        <span class="bg-white text-slate-700 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-xs border border-slate-100">Del Valle</span>
+        <span class="bg-white text-slate-700 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-xs border border-slate-100">Coyoacán y San Ángel</span>
+        <span class="bg-white text-slate-700 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-xs border border-slate-100">Interlomas y Tecamachalco</span>
+        <span class="bg-white text-slate-700 text-xs font-medium px-3.5 py-1.5 rounded-full shadow-xs border border-slate-100">Satélite y Echegaray</span>
+      </div>
+
+      <!-- TARJETA: REVISA TU ZONA EN SEGUNDOS (CON 3 CUADROS) -->
+      <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100">
+        <h3 class="text-lg font-extrabold text-slate-900 mb-5">Revisa tu zona en segundos</h3>
+
+        <form id="zonaForm" class="space-y-4">
+          <!-- Cuadro 1: Código Postal -->
+          <div>
+            <label for="cp" class="block text-xs font-semibold text-slate-700 mb-1.5">Código postal</label>
+            <input 
+              type="text" 
+              id="cp" 
+              name="cp" 
+              maxlength="5" 
+              pattern="[0-9]{5}"
+              placeholder="Ej. 03100" 
+              required
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0099d6] focus:border-transparent"
+            />
+          </div>
+
+          <!-- Cuadro 2: Nombre -->
+          <div>
+            <label for="nombre" class="block text-xs font-semibold text-slate-700 mb-1.5">Nombre</label>
+            <input 
+              type="text" 
+              id="nombre" 
+              name="nombre" 
+              placeholder="Tu nombre completo" 
+              required
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0099d6] focus:border-transparent"
+            />
+          </div>
+
+          <!-- Cuadro 3: WhatsApp / Teléfono -->
+          <div>
+            <label for="whatsapp" class="block text-xs font-semibold text-slate-700 mb-1.5">WhatsApp</label>
+            <input 
+              type="tel" 
+              id="whatsapp" 
+              name="whatsapp" 
+              maxlength="10"
+              placeholder="10 dígitos (Ej. 5512345678)" 
+              required
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#0099d6] focus:border-transparent"
+            />
+          </div>
+
+          <!-- Único botón de envío -->
+          <button 
+            type="submit" 
+            id="btnSubmit"
+            class="w-full bg-[#0077a8] hover:bg-[#00628b] text-white font-bold text-sm py-3.5 rounded-xl transition shadow-sm mt-2">
+            Enviar datos
+          </button>
+        </form>
+
+        <!-- Mensaje de confirmación al guardar (oculto hasta que envían) -->
+        <div id="mensajeExito" class="hidden text-center py-6 space-y-3">
+          <div class="w-12 h-12 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto text-xl font-bold">
+            ✓
+          </div>
+          <h4 class="text-lg font-extrabold text-slate-900">¡Datos recibidos!</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Gracias por registrarte. Un asesor de <strong>aQa a domicilio</strong> revisará la cobertura de tu código postal y te contactará en breve por WhatsApp o llamada.
+          </p>
+          <button 
+            type="button" 
+            onclick="resetForm()" 
+            class="text-xs font-semibold text-[#0077a8] hover:underline pt-2">
+            Registrar otro código postal
+          </button>
+        </div>
+
+        <p id="textoPrivacidad" class="text-[11px] text-center text-slate-400 mt-3">
+          Tus datos están seguros. Te contactamos en minutos.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGEN DEL AGUA -->
+  <section class="max-w-xl mx-auto px-5 py-14">
+    <h2 class="text-3xl font-extrabold text-slate-900 leading-tight mb-5">
+      ¿Sabes de dónde viene el agua que tomas?
+    </h2>
+    <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+      <p>
+        El agua de garrafón que compras en la tienda no siempre viene de un manantial. Mucha es agua de red o pozo procesada industrialmente.
+      </p>
+      <p>
+        El agua de aQa nace en el manantial San Bartolo, en el Estado de México, rodeado de bosques y filtrado naturalmente durante años a través de rocas volcánicas, que le dan su composición mineral natural. No pasa por procesos de ósmosis inversa ni químicos agresivos. Sólo filtración y purificación estricta, con análisis microbiológicos y fisicoquímicos realizados en cada lote que embotellamos.
+      </p>
+      <p>
+        Tiene certificación Kosher y un sabor limpio, ligero y natural. Una diferencia que se nota desde el primer vaso.
+      </p>
+    </div>
+
+    <!-- FOTO BOTELLA MANANTIAL -->
+    <div class="mt-8 rounded-3xl overflow-hidden shadow-md bg-slate-100 aspect-[4/3]">
+      <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80" alt="Agua de manantial San Bartolo aQa" class="w-full h-full object-cover" />
+    </div>
+  </section>
+
+  <!-- POR QUÉ AQA -->
+  <section class="bg-slate-50/70 py-14 px-5">
+    <div class="max-w-xl mx-auto">
+      <div class="text-center mb-8">
+        <p class="text-[11px] font-bold tracking-widest uppercase text-[#0077a8] mb-2">POR QUÉ AQA</p>
+        <h2 class="text-3xl font-extrabold text-slate-900">Pureza que se puede comprobar.</h2>
+      </div>
+
+      <!-- FOTO GARRAFÓN EN COCINA -->
+      <div class="rounded-3xl overflow-hidden shadow-sm bg-white mb-6 aspect-[4/3]">
+        <img src="https://images.unsplash.com/photo-1559839914-17aae19cec71?auto=format&fit=crop&w=900&q=80" alt="Garrafón aQa 20 litros" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-xs">
+          <div class="w-9 h-9 rounded-xl bg-sky-50 text-[#0099d6] flex items-center justify-center mb-3 font-bold">💧</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1">100% de manantial</h3>
+          <p class="text-sm text-slate-600">Nace en el manantial San Bartolo, filtrada naturalmente por rocas volcánicas.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-xs">
+          <div class="w-9 h-9 rounded-xl bg-sky-50 text-[#0099d6] flex items-center justify-center mb-3 font-bold">🛡️</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1">Certificación Kosher</h3>
+          <p class="text-sm text-slate-600">Avalada bajo los estándares más estrictos de calidad y pureza en cada proceso.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-xs">
+          <div class="w-9 h-9 rounded-xl bg-sky-50 text-[#0099d6] flex items-center justify-center mb-3 font-bold">🔬</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1">Analizada por lote</h3>
+          <p class="text-sm text-slate-600">Cada producción pasa por pruebas de laboratorio antes de salir a ruta.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-xs">
+          <div class="w-9 h-9 rounded-xl bg-sky-50 text-[#0099d6] flex items-center justify-center mb-3 font-bold">🚚</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1">A tu puerta</h3>
+          <p class="text-sm text-slate-600">Sin cargar garrafones ni hacer filas. Visitas periódicas programadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="max-w-xl mx-auto px-5 py-14">
+    <div class="text-center mb-10">
+      <p class="text-[11px] font-bold tracking-widest uppercase text-[#0077a8] mb-2">CÓMO FUNCIONA</p>
+      <h2 class="text-3xl font-extrabold text-slate-900">Tres pasos y listo.</h2>
+    </div>
+
+    <div class="space-y-7 mb-10">
+      <div>
+        <span class="text-3xl font-extrabold text-sky-200 block mb-1">1</span>
+        <p class="text-sm text-slate-700 font-medium">Nos dejas tu código postal, nombre y teléfono en el formulario.</p>
+      </div>
+      <div>
+        <span class="text-3xl font-extrabold text-sky-200 block mb-1">2</span>
+        <p class="text-sm text-slate-700 font-medium">Un asesor te contacta para confirmar tu cobertura, precio y horario de entrega.</p>
+      </div>
+      <div>
+        <span class="text-3xl font-extrabold text-sky-200 block mb-1">3</span>
+        <p class="text-sm text-slate-700 font-medium">Recibes tu agua en casa. Tu repartidor asignado llevará tu ruta periódica para que nunca te falte.</p>
+      </div>
+    </div>
+
+    <!-- Mockup notificación -->
+    <div class="bg-slate-900 rounded-3xl p-6 text-white max-w-xs mx-auto shadow-lg">
+      <div class="text-center text-4xl font-extrabold tracking-tight text-sky-300 mb-5">18:00</div>
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-3.5 text-xs">
+        <div class="flex justify-between text-sky-300 font-bold mb-1">
+          <span>aQa a domicilio</span>
+          <span class="text-slate-400 font-normal">Ahora</span>
+        </div>
+        <p class="text-slate-200">¡Hola! Tu ruta está confirmada. Mañana pasamos a entregar tus garrafones aQa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUESTRA AGUA / PRESENTACIONES -->
+  <section class="bg-slate-50/70 py-14 px-5">
+    <div class="max-w-xl mx-auto">
+      <div class="text-center mb-8">
+        <p class="text-[11px] font-bold tracking-widest uppercase text-[#0077a8] mb-2">NUESTRA AGUA</p>
+        <h2 class="text-3xl font-extrabold text-slate-900">Elige cómo la quieres.</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Garrafón 20L -->
+        <div class="bg-white rounded-3xl p-7 text-center border border-slate-100 shadow-xs">
+          <div class="w-44 h-44 mx-auto mb-4 rounded-2xl overflow-hidden bg-slate-50">
+            <img src="https://images.unsplash.com/photo-1559839914-17aae19cec71?auto=format&fit=crop&w=500&q=80" alt="Garrafón 20 L" class="w-full h-full object-cover" />
+          </div>
+          <p class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-1">PRESENTACIÓN PRINCIPAL</p>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">Garrafón 20 L</h3>
+          <p class="text-xs text-slate-600 max-w-xs mx-auto mb-5">
+            Para tu hogar u oficina. Sin necesidad de comprar envase si ya tienes uno.
+          </p>
+          <a href="#revisar-zona" class="inline-block bg-[#0077a8] hover:bg-[#00628b] text-white text-xs font-bold px-6 py-3 rounded-xl transition">
+            Pedir garrafón
+          </a>
+        </div>
+
+        <!-- Otras presentaciones -->
+        <div class="bg-white rounded-3xl p-7 text-center border border-slate-100 shadow-xs">
+          <div class="w-44 h-44 mx-auto mb-4 rounded-2xl overflow-hidden bg-slate-50">
+            <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=500&q=80" alt="Otras presentaciones aQa" class="w-full h-full object-cover" />
+          </div>
+          <p class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-1">OTRAS PRESENTACIONES</p>
+          <h3 class="text-xl font-extrabold text-slate-900 mb-2">¿Buscas otro tamaño?</h3>
+          <p class="text-xs text-slate-600 max-w-xs mx-auto mb-5">
+            Pregunta por nuestras presentaciones individuales y familiares.
+          </p>
+          <a href="#revisar-zona" class="inline-block bg-[#0077a8] hover:bg-[#00628b] text-white text-xs font-bold px-6 py-3 rounded-xl transition">
+            Consultar presentaciones
+          </a>
+        </div>
+      </div>
+
+      <p class="text-[11px] text-center text-slate-400 mt-5">
+        Precios y disponibilidad sujetos a cobertura.
+      </p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="max-w-xl mx-auto px-5 py-14">
+    <div class="rounded-3xl overflow-hidden mb-8 max-w-sm mx-auto aspect-[4/3] bg-slate-100">
+      <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" alt="Cliente feliz tomando agua aQa" class="w-full h-full object-cover" />
+    </div>
+
+    <p class="text-[11px] font-bold tracking-widest uppercase text-[#0077a8] mb-1">RESEÑAS</p>
+    <h2 class="text-3xl font-extrabold text-slate-900 mb-7">Lo que dicen nuestros clientes.</h2>
+
+    <div class="divide-y divide-slate-100">
+      <div class="py-5">
+        <div class="text-amber-400 text-xs mb-2">★★★★★</div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-2">
+          "El agua sabe súper ligera a comparación de otros garrafones. Además los repartidores son súper puntuales y siempre me avisan antes de pasar. Excelente servicio."
+        </p>
+        <p class="text-xs font-bold text-slate-900">Sofía M. · Polanco</p>
+      </div>
+
+      <div class="py-5">
+        <div class="text-amber-400 text-xs mb-2">★★★★★</div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-2">
+          "Llevamos más de un año pidiendo aQa en la oficina y en casa. Me da mucha tranquilidad que tenga análisis de laboratorio y certificación Kosher."
+        </p>
+        <p class="text-xs font-bold text-slate-900">Carlos R. · Del Valle</p>
+      </div>
+
+      <div class="py-5">
+        <div class="text-amber-400 text-xs mb-2">★★★★★</div>
+        <p class="text-sm text-slate-600 leading-relaxed mb-2">
+          "Me encanta que aceptaron mis garrafones anteriores sin cobrarme envase nuevo. El sabor sí se siente muy distinto al agua común."
+        </p>
+        <p class="text-xs font-bold text-slate-900">Mariana G. · Satélite</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL OSCURO -->
+  <section class="px-5 pb-14">
+    <div class="max-w-xl mx-auto bg-[#072636] text-white rounded-3xl p-8 sm:p-10 text-center shadow-lg">
+      <div class="w-12 h-12 rounded-full bg-[#0099d6] flex items-center justify-center text-white font-extrabold text-base mx-auto mb-5">
+        aQa
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight mb-4">
+        Tu próximo garrafón puede llegar sin que salgas de casa.
+      </h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-7 max-w-md mx-auto">
+        Más de 40 años llevando agua de manantial limpia y confiable a hogares y oficinas. Déjanos tus datos y programa tu primer pedido.
+      </p>
+      <a href="#revisar-zona" class="inline-block bg-[#0099d6] hover:bg-[#0082b8] text-white font-bold text-sm px-8 py-4 rounded-xl transition">
+        Registrar mi pedido
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-100 py-8 px-5 text-center text-xs text-slate-400 space-y-1">
+    <p>© 2026 aQa México · Agua de manantial purificada</p>
+    <p>CDMX y Área Metropolitana · 100% natural</p>
+  </footer>
+
+  <!-- ENVÍO SILENCIOSO A GOOGLE SHEETS / EXCEL + EVENTO LEAD DE META -->
+  <script>
+    const form = document.getElementById('zonaForm');
+    const btnSubmit = document.getElementById('btnSubmit');
+    const mensajeExito = document.getElementById('mensajeExito');
+    const textoPrivacidad = document.getElementById('textoPrivacidad');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const cp = document.getElementById('cp').value.trim();
+      const nombre = document.getElementById('nombre').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+
+      btnSubmit.disabled = true;
+      btnSubmit.textContent = "Guardando tus datos...";
+
+      // Registrar conversión (Lead) en el Píxel de Meta
+      if (typeof fbq === 'function') {
+        fbq('track', 'Lead', {
+          content_name: 'Formulario Cobertura aQa',
+          postal_code: cp
+        });
+      }
+
+      // Enviar registro a la base de datos (Google Sheets / Excel)
+      fetch(GOOGLE_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          cp: cp,
+          nombre: nombre,
+          whatsapp: whatsapp
+        })
+      })
+      .then(() => {
+        form.classList.add('hidden');
+        textoPrivacidad.classList.add('hidden');
+        mensajeExito.classList.remove('hidden');
+      })
+      .catch(() => {
+        // Aunque haya demora de red, confirmamos al usuario y rehabilitamos botón
+        form.classList.add('hidden');
+        textoPrivacidad.classList.add('hidden');
+        mensajeExito.classList.remove('hidden');
+      });
+    });
+
+    function resetForm() {
+      form.reset();
+      btnSubmit.disabled = false;
+      btnSubmit.textContent = "Enviar datos";
+      mensajeExito.classList.add('hidden');
+      form.classList.remove('hidden');
+      textoPrivacidad.classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
